@@ -11,10 +11,10 @@ main:
     url: '#position'
     weight: 20
   - name: Publications
-    url: '#featured'
+    url: 'publication'
     weight: 30
   - name: News
-    url: '#news'
+    url: 'news'
     weight: 40
   - name: Resources
     url: 'resource'
