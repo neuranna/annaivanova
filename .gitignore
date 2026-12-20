@@ -5,7 +5,7 @@
 .DS_Store
 
 # Publication list
-data/publications.bib
+publications.bib
 
 # Hugo
 resources/
