@@ -10,15 +10,9 @@ main:
   - name: Position
     url: '#position'
     weight: 20
-  - name: Publications
-    url: 'publication'
+  - name: Lab Website
+    url: 'https://www.language-intelligence-thought.net/'
     weight: 30
-  - name: News
-    url: 'news'
-    weight: 40
-  - name: Resources
-    url: 'resource'
-    weight: 50
   - name: Thesis
     url: uploads/Anna_Ivanova_thesis.pdf
     weight: 60
