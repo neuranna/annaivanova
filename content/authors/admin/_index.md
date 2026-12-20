@@ -19,7 +19,7 @@ organizations:
 interests:
   - Neuroscience of language and cognition
   - The link between language and world knowledge in humans and in AI models
-  - Inner speech
+  - Inner language
 
 # Education to show in About widget
 education:
